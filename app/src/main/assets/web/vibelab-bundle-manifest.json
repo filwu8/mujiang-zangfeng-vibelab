@@ -1,0 +1,16 @@
+{
+  "game": "mujiang-solo",
+  "displayName": "暮江藏锋",
+  "sourceDist": "F:\\doodlewar.1photo.top\\dist\\client",
+  "entry": "wuxia.html",
+  "files": 196,
+  "totalBytes": 79574056,
+  "largestFileBytes": 6998080,
+  "excludedFiles": 164,
+  "excludedBytes": 21685844,
+  "excludeSuffixes": [
+    ".gz",
+    ".br"
+  ],
+  "generatedAt": "2026-12-30T07:11:47.379Z"
+}

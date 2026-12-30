@@ -1,0 +1,1 @@
+import{a as e,c as t,i as n,l as r,n as i,o as a,r as o,s,t as c}from"./wuxia-actors-Dkf_r2Es.js";export{r as WUXIA_TAIJI_JIAN_FORMS,c as actorRig,i as animateWuxiaFoe,o as createWuxiaActor,n as createWuxiaFoe,e as disposeWuxiaActor,a as prepareWuxiaCombatSwordsman,s as prepareWuxiaRagdoll,t as wuxiaActorBladePose};

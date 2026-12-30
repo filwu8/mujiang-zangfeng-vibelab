@@ -1,0 +1,73 @@
+{
+  "version": "browser-authored-compact-cutout-donors-v6",
+  "algorithmSha": "ec791f1903d8b040f1d45db3902b716b9a6fd8ad920db31c6b4496a39e839e96",
+  "recipeModuleHash": "45e44d8c30309949317fce7d95f07e5964fdb8e3e4e55a03914119126bcac06c",
+  "createdAt": "2026-10-16T09:16:59.843Z",
+  "ownership": "Derived only from existing project atlas pixels; source attribution/licenses remain unchanged.",
+  "surfaces": [
+    {
+      "source": "foliage/valley-tree-atlas.webp",
+      "sourceHash": "559d324790e96642eb05efe7c93a5502c4546091f7ed5d0561097db32c497faa",
+      "sourceBytes": 970162,
+      "url": "prepared-surfaces/valley-tree-atlas.bin",
+      "outputHash": "ee23fcdf9cdd3f0dd3b3926c93138cc179acd8e45f4590fc0dfd60c7f5d2a36c",
+      "outputBytes": 417851,
+      "brotliBytes": 118691,
+      "width": 1254,
+      "height": 1254,
+      "changedPixels": 207522,
+      "rgbaHash": "e930467594247e328b80d3fc3d27bfd0b39e34ab7e417891e0d98076e504467a",
+      "preCanvasVisibleRgbEqual": true,
+      "alphaUnchanged": true,
+      "sourcePipeline": "actual-browser-canvas-drawImage-five-pixel-edge-bleed-and-alpha-rounding"
+    },
+    {
+      "source": "foliage/broadleaf-canopy-clusters.webp",
+      "sourceHash": "f61b9e02c4dba24fa3913610d9c584eaa716d86ab8a4e818532958920c7c9a79",
+      "sourceBytes": 1054852,
+      "url": "prepared-surfaces/broadleaf-canopy-clusters.bin",
+      "outputHash": "f87e3d0b70a92b234e703fc7cd1bddb707778088028b4b91c4cde2ccb37a912a",
+      "outputBytes": 482652,
+      "brotliBytes": 147947,
+      "width": 1254,
+      "height": 1254,
+      "changedPixels": 239876,
+      "rgbaHash": "d5fd360da6f7e2726dfe021be68e1cb37bdddb8daad494478001a2a319487c2c",
+      "preCanvasVisibleRgbEqual": true,
+      "alphaUnchanged": true,
+      "sourcePipeline": "actual-browser-canvas-drawImage-five-pixel-edge-bleed-and-alpha-rounding"
+    },
+    {
+      "source": "foliage/mei-blossom-clusters-v2.webp",
+      "sourceHash": "36827fbdca8661deb14ba870ce296f5d707bb15862b3abb0dc73f4fe3d12fc79",
+      "sourceBytes": 1010426,
+      "url": "prepared-surfaces/mei-blossom-clusters-v2.bin",
+      "outputHash": "badc1125809d42eb60edf98d070bab29259ddde6f0f07654bbfc1de70b4e7b58",
+      "outputBytes": 335656,
+      "brotliBytes": 92309,
+      "width": 1254,
+      "height": 1254,
+      "changedPixels": 166290,
+      "rgbaHash": "2760d994ff361351bf94cb769e90497e35d3e3105345f2dcbc83277f80d8be6c",
+      "preCanvasVisibleRgbEqual": true,
+      "alphaUnchanged": true,
+      "sourcePipeline": "actual-browser-canvas-drawImage-five-pixel-edge-bleed-and-alpha-rounding"
+    },
+    {
+      "source": "foliage/riverbank-groundcover-atlas-v4.webp",
+      "sourceHash": "3597544c98791a976329aaaed0193e2a0bb4adec3e27d4cb38083399f219f974",
+      "sourceBytes": 728820,
+      "url": "prepared-surfaces/riverbank-groundcover-atlas-v4.bin",
+      "outputHash": "121f0f31154e30b4e13fe1ea8313013aca404054c172e77bb0f003b3199824d3",
+      "outputBytes": 431028,
+      "brotliBytes": 122308,
+      "width": 1254,
+      "height": 1254,
+      "changedPixels": 214176,
+      "rgbaHash": "2ef132c747339fda8a5fbc55608e1a9997f4e65a6d68a0b3fab8ef441cd5cb08",
+      "preCanvasVisibleRgbEqual": true,
+      "alphaUnchanged": true,
+      "sourcePipeline": "actual-browser-canvas-drawImage-five-pixel-edge-bleed-and-alpha-rounding"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import{n as e,r as t,t as n}from"./wuxia-actor-head-detail-ClTGWbeC.js";export{n as WUXIA_ACTOR_HEAD_DETAIL_VERSION,e as createWuxiaActorHeadDetail,t as wuxiaActorHeadDetail};

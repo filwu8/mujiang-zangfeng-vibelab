@@ -1,0 +1,65 @@
+# PICO Vibe Lab 发布清单 — 暮江藏锋（单人）
+# 字段口径依据官方《Android Spatial 与 Unity 应用的提交要求》与 pico-release-cli-cn。
+# 标有 TODO(创作者) 的字段必须由本人按真实信息填写，提交前请运行 tools/check_vibelab.py。
+
+app:
+  # pico-release-cli add 建立草稿后会自动回写正整数 App ID；首次发布保持 null。
+  id: null
+  name: "暮江藏锋"
+  slogan: "一江暮色，两岸藏锋：以七门武艺独行石桥竹径的武侠河谷。"
+  description: |
+    《暮江藏锋》是 GejieSoft Ltd 开发的三维武侠动作游戏单人体验，取材于纸墨与河谷意象，以青锋、雁翎刀、火铳、折铁弓等七门武艺构建近身攻防与远距博弈。
+    - 双桥环线与西岸竹径、东岸客栈、练武场和高处栈道，支持自由探索与路线绕行
+    - 四向起手、架势格挡、弹反与体力管理，命中反馈贴合真实兵器接触
+    - 火绳火铳装填与袖口避让、折铁弓满拉承诺点与贴身限制
+    - 持剑或刀可砍树，累计刀数后整树摇摆、楔口加深并倒伏
+    - 入水后游泳与潜水，靠近船侧可登船
+    - 当前版本为平面大屏可玩版，已预留 WebXR 沉浸入口，将在后续版本按 S1-S4 门禁逐步开放头显双目与手柄交互
+    操作：WASD 移动，鼠标转向，1-7 切换兵器，左键攻击，右键架势/瞄准，空格跳跃，Shift 闪身，R 装填，Esc 暂停。
+  tags:
+    - vibelab_server_vibe_app_tag_action_shooter
+  category: game
+  icon: store/icon-1024.jpg
+  landscape: store/poster-2560x1440.jpg
+  detail_images:
+    - store/detail-1.jpg
+    - store/detail-2.jpg
+  videos: []
+
+version:
+  name: "V0.1.0"
+  notes: |
+    首次发布《暮江藏锋》单人体验。包含单人 7 槽兵器、双桥河谷地图、砍树与登船、游泳与潜水；以 Android Spatial 工程承载预构建的 Web 产物，通过 PICO OS 6 Web Runtime 运行。沉浸 VR 双目与手柄适配尚未实装，本版本仅声明平面大屏交互。
+  # review_notes: "启动后点击「进入灰盒地图」；WASD 移动，1-7 切兵器，左键攻击。"
+
+build:
+  repo_url: https://github.com/filwu8/mujiang-zangfeng-vibelab
+  repo_visibility: public
+  # 省略时 CLI 使用本地 git HEAD；网页表单需填写完整 40 位 commit sha，用 git rev-parse HEAD 获取。
+  # commit_sha: ""
+  tech_stack: android_spatial
+  ai_tool: "WorkBuddy (CodeBuddy Code)"
+  ai_model: "claude-opus-6"
+  # 当前未实装头显双目/手柄/手势，按真机能力如实声明 none；S2-S4 验收后再变更并更新版本。
+  features:
+    - none
+  teammates: []
+
+  # ---- 以下为团队 CI/校验器扩展，官方 CLI 会忽略 ----
+  working_dir: "."
+  command: "./gradlew assembleRelease"
+  apk_path: "app/build/outputs/apk/release/app-release-unsigned.apk"
+  abi:
+    - "arm64-v8a"
+  min_sdk: 32
+  compile_sdk: 35
+  target_sdk: 35
+  page_size_kb: 16
+
+spatial:
+  sdk: "com.pico.spatial:bom:6.3.4"
+  icon_spec: "PXRC-Package-R1001"
+  experimental_api: true
+  containers:
+    - id: "MujiangZangfengMain"
+      form: "planar"

@@ -1,0 +1,1 @@
+import{n as e,t}from"./wuxia-fist-motion-DBOqgGYH.js";export{t as WUXIA_FIST_POSE_VERSION,e as wuxiaFistMotion};

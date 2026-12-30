@@ -1,0 +1,25 @@
+{
+  "bpm": 80,
+  "key": "D minor pentatonic",
+  "original": true,
+  "stems": [
+    {
+      "file": "river-dusk-v1.mp3",
+      "seconds": 48,
+      "channels": 1,
+      "sampleRate": 32000,
+      "bytes": 577242,
+      "peak": 0.2228752331637956,
+      "rms": 0.04961670383853516
+    },
+    {
+      "file": "river-pulse-v1.mp3",
+      "seconds": 12,
+      "channels": 1,
+      "sampleRate": 32000,
+      "bytes": 145243,
+      "peak": 0.2725165657451262,
+      "rms": 0.034141056608975866
+    }
+  ]
+}

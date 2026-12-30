@@ -1,0 +1,46 @@
+{
+  "recipe": "embedded-png-to-webp-q88-alpha95-v1",
+  "encoder": "sharp@0.34.5",
+  "sourceHash": "31b1bce8b3d150cad23b3d703fa61e624fbe7e0ecfc4d35e77c1b6cd24ba8f9d",
+  "outputHash": "a1736097cfb6cedd11860fc8f38d7aa21bc3f36c5a4e138a4b37dc8f5c0d01e2",
+  "sourceBytes": 6998080,
+  "outputBytes": 1925680,
+  "ownership": "Derived from the project-authored swordsman GLB; no geometry or animation changes.",
+  "images": [
+    {
+      "name": "middleage_lightskinned_male_diffuse2",
+      "sourceBytes": 3726499,
+      "sourceHash": "f66fbc393b725ccb83ce97c34d47cf4a6f1853c76c9bb534c23dc4dd272f82fe",
+      "outputBytes": 257854,
+      "outputHash": "30bf4cec02606187a0f3690278f6a4d9a35aef3d3972ec968fb949e5b4a587f0"
+    },
+    {
+      "name": "eyebrow001",
+      "sourceBytes": 89486,
+      "sourceHash": "8bfe676f59c8d9a0cc143e533b3a3fea0ff3fa4bd078f814592e1219e833d98f",
+      "outputBytes": 33128,
+      "outputHash": "aa3cdc6eb5e3127ec2d6ef08d184e8f0955ee49b5258797c8cad647341c17279"
+    },
+    {
+      "name": "eyelashes01",
+      "sourceBytes": 89996,
+      "sourceHash": "a0bfec6c23f21d8f3cb8056fcfdb367967de7d6f0e88426cbc067fb961fba776",
+      "outputBytes": 45970,
+      "outputHash": "57b2fcb04c21f3db6a94bdb04bb5b16cd9411e64ffbb9134e972fbaa0f0ac073"
+    },
+    {
+      "name": "brown_eye",
+      "sourceBytes": 602460,
+      "sourceHash": "0bedd855859da46dc08f358938555d66fe0436791a75a4c371ed930cc1fe9e25",
+      "outputBytes": 35442,
+      "outputHash": "6b5006aaf7c4118c05053e82c17911a8521ba053f65825febdb9505456affc10"
+    },
+    {
+      "name": "ponytail01_diffuse",
+      "sourceBytes": 1185299,
+      "sourceHash": "d17a3b54107e3426f20887a341c17973ec46dd86f3320258e9c90fe743d5d854",
+      "outputBytes": 248944,
+      "outputHash": "b374899b6e9cdb9fe881d678feaa7d8d3fa0a04fe7f668e2f363917774164fa7"
+    }
+  ]
+}

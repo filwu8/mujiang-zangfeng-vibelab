@@ -1,0 +1,39 @@
+暮江藏锋本地素材
+已归档的制作源 PNG/JPG 相对路径从此处起以仓库根目录 `assets/wuxia-source/` 为前缀；这些文件保留在源码仓库，不进入 `public` 发布资源。运行时使用的 WebP/JPEG 路径仍位于本目录树。`assets/wuxia-source/README.md` 列有迁移清单和用途。
+
+
+开场剑客基础人体：由 MakeHuman Community MPFB 在 Blender 中生成为 GLB；基础人体网格、骨骼与皮肤属于 MakeHuman CC0 系统素材，局部 PBR 材质与站姿在本项目中调整。2026-10-04 按官方系统包实际文件复核：`skins/middleage_asian_male/middleage_asian_male.mhmat` 引用 `middleage_lightskinned_male_diffuse2.png`，官方 PNG 与 GLB 内嵌 PNG 的 SHA-256 完全一致（e897c4cc1b6ad5d10a7d2b2be92402feda4e772e6582dfaf0a1e8fc4621d8097）。因此皮肤素材是 middleage_asian_male，内嵌图像名称与材质名不同；2026-10-01 把两者视为不一致的更正撤回。面部轮廓另由项目代码调整。MakeHuman 系统素材与逐项 CC0 索引：https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html ；MPFB 许可说明：https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md
+
+樱花枝叶图集：由 OpenAI ImageGen 为本项目生成，2026-09-24；运行时使用 WebP 转码版。
+樱树细花簇图集第二版：由内置 OpenAI ImageGen 为本项目生成，2026-10-04；`foliage/mei-blossom-clusters-v2.png` 为3×3透明源图，运行时使用同名WebP（quality96/alphaQuality100）；旧图集保留为加载回退。提示、透明度及哈希记录在 `docs/references/2026-10-04-blossom-crown/`。
+远景天空山谷全景与阔叶树/柳树/松树图集：由 OpenAI ImageGen 为本项目生成，2026-09-25；运行时使用 WebP 转码版。
+湿润河岸泥土/碎石底色贴图：由 OpenAI ImageGen 为本项目生成，2026-09-25；用于河水至草岸的窄过渡层，运行时使用 WebP 转码版。
+河岸灌木叶簇图集：由 OpenAI ImageGen 为本项目生成，2026-09-25；3×3 透明枝叶图集，运行时用于交叉叶片灌木。
+近岸地被图集：由 OpenAI ImageGen 为本项目生成，2026-09-27；`foliage/riverbank-groundcover-atlas.png` 为源图，运行时使用 WebP 转码版；3×3 透明地被/蕨类/莎草切图作为河岸交叉卡片植被，原灌木图集仍留作加载回退。
+近岸地被图集第二版：由 OpenAI ImageGen 为本项目生成，2026-09-27；`foliage/riverbank-groundcover-atlas-v2.png` 为源图，运行时使用 WebP 转码版；作为第一版的视觉复核候选，第一版保留作加载回退。
+近岸中性光地被图集第四版：由内置 OpenAI ImageGen 为本项目生成并定向修正，2026-10-06；`foliage/riverbank-groundcover-atlas-v4.png` 为3×3透明源图，运行时WebP使用quality84编码、alpha逐字节保持。减少原照片强高光与土团，原图集保留作加载回退。完整提示、转换与实际画面对照记录在 `docs/references/2026-10-06-bank-foliage-atlas/`；不是实拍或真实物种扫描。
+近岸实景蕨丛：Fern 02，Poly Haven，CC0 1.0；使用 `foliage/fern_02/fern_02_1k.gltf` 及其 1K PBR 贴图，官方素材页：https://polyhaven.com/a/fern_02 。
+阔叶树冠枝叶图集：由 OpenAI ImageGen 为本项目生成，2026-09-25；`foliage/broadleaf-canopy-atlas.webp` 为第一版单枝叶素材，`foliage/broadleaf-canopy-clusters.webp` 为密集叶簇转码版，当前用于近岸三维枝干。
+江南苔石河岸底色候选：由 OpenAI ImageGen 为本项目生成并编辑，2026-09-27；v1/v2 约 1.25K 方形平铺底色已归档在 `assets/wuxia-source/textures/`，当前运行时未加载。
+剑客外袍布料底色：由 OpenAI ImageGen 为本项目生成，2026-09-27；`textures/worn-ink-woven-cloth-albedo-v1.png` 为源图，运行时使用 JPEG 94 质量转码版；用于墨蓝旧化布料的 PBR base color，法线仍由 Three.js 生成低强度微织纹。
+剑客外袍细平纹底色第二版：由 OpenAI ImageGen 为本项目生成，2026-09-28；`textures/worn-ink-fiber-albedo-v2.png` 为源图，运行时使用 JPEG 92 质量转码版；替换高反差针织感纹理，表现低反差旧墨蓝纤维与轻微旅尘。
+
+以下 CC0-1.0 纹理与项目内沉没圣堂共用：
+- Monastery Stone Floor（颜色与 OpenGL 法线）：Amal Kumar
+  https://polyhaven.com/a/monastery_stone_floor
+- Rock Wall 11（颜色与 OpenGL 法线）：Dimitrios Savva
+  https://polyhaven.com/a/rock_wall_11
+- Leafy Grass（1K 颜色、OpenGL 法线、粗糙度）：Charlotte Baglioni
+  https://polyhaven.com/a/leafy_grass
+- Forest Ground 01（1K 颜色、OpenGL 法线、粗糙度）：Rob Tuytel
+  https://polyhaven.com/a/forrest_ground_01
+- Grass Ground（1K 颜色、OpenGL 法线、粗糙度）：Charlotte Baglioni
+  https://polyhaven.com/a/grass_ground
+
+上述 Poly Haven 纹理依据 CC0-1.0 使用；源 1K JPG 归档于 `assets/wuxia-source/textures/`，当前运行时使用的 WebP 副本由 sharp 0.35.4 以 quality 96 转码。Grass Ground 源图也保留作素材来源记录，当前运行时不加载。感谢 Poly Haven 提供开放素材。
+旧木桥桥面 1K PBR 纹理：Wooden Planks（颜色、OpenGL 法线、粗糙度），Charlotte Baglioni 摄影、Dario Barresi 处理，Poly Haven，CC0 1.0；源 JPG 位于 `assets/wuxia-source/textures/wood-planks-v1/`，运行时使用 WebP 转码版；官方素材页：https://polyhaven.com/a/wooden_planks 。桥面通过实例 UV 分行采样各自木板，避免把整张木板图集压缩进单块窄木板。
+
+直剑与拳套轻击运动曲线（2026-10-10）：Gres，Humanoid Soulslike Animations，OpenGameArt，CC0。
+来源：https://opengameart.org/content/humanoid-soulslike-animations
+从 SS_Main_Light_Attack_01/02/03、FW_Main_LightAttack01/03、FW_DW_LightAttack03 的 FBX 骨骼运动离线采样；部分片段镜像、截段并缩放为本项目第一人称腕轨/肘引导。保留本项目人物与物理握持约束；不使用其人物网格，不在运行时加载原 FBX。
+普通持剑 NPC 的三段轻击（2026-10-10）：同一 Gres CC0 直剑来源，经 Blender 4.5 LTS 按关节方向适配至现有 MakeHuman GLB，烘焙躯干、手腕与肘部运动。运行时保留本项目剑柄朝向、握持限位和脚底接地；复制玩家与其他兵器沿原动作路径。编辑源和离线导出脚本保存在 docs/references/2026-10-10-blender-actor/ 与 scripts/blender/。

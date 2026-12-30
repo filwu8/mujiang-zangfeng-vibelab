@@ -1,0 +1,6 @@
+Xiaolai Regular v3.126 by LXGW, derived from SetoFont.
+Source: https://github.com/lxgw/kose-font
+License: SIL Open Font License 1.1; see OFL.txt.
+Local web subset renamed Kejian Scribble. Original copyright records retained.
+
+TownSerif / TownSerifFull: Noto Serif SC, Google Fonts / Noto project. SIL OFL 1.1, see NOTO-OFL.txt. `town-serif.woff2` is a local subset regenerated from application source text by `scripts/subset-town-serif.py`; `town-serif-full.woff2` remains the fallback for rare or dynamic glyphs. https://github.com/google/fonts/tree/main/ofl/notoserifsc

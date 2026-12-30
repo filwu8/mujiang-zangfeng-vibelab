@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.keystore
+*.jks
+.env
+.secrets/
+.DS_Store
+# app/src/main/assets/web/ and store/ MUST be committed: Vibe Lab cloud build
+# does not run Node, so the pre-built web bundle is part of the source of truth.

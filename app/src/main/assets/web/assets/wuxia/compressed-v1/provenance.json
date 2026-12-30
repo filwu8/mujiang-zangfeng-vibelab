@@ -1,0 +1,188 @@
+{
+  "recipe": "environment-albedo-etc1s-q255-mips-flipped-v3",
+  "encoder": "ktx2-encoder@0.6.0",
+  "moduleHash": "77ef1c8d4ff20050d4bee8be1108b46828ee872eaf480fe0da21b1368fbc38c6",
+  "ownership": "Derived from existing project textures; original attribution and licenses apply. wet-pebbled-riverbank-color-1k.webp was resampled 1254x1254 -> 1252x1252 with Lanczos3 for 4x4 block alignment; all other sources are unchanged. KTX2 files keep the native full mip chain; game/wuxia-assets.ts truncates CompressedTexture.mipmaps to >=4x4 at runtime.",
+  "textures": [
+    {
+      "source": "textures/bark-brown-color-1k.webp",
+      "sourceHash": "3049711858a243f9599fff8ace7a6c5bc31ffa52df6734581aa7228dc9bca552",
+      "sourceBytes": 623162,
+      "file": "bark-brown-color-1k.ktx2",
+      "outputHash": "937243bc0962907a881c474b435f2e36997d2e5797da7eea95ee22abec9e622e",
+      "bytes": 277557,
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/river-rock-color-1k.webp",
+      "sourceHash": "b060684706edad1c5476e9a5ef510224df4fb453ffdefb3eb96574257339f4dd",
+      "sourceBytes": 697128,
+      "file": "river-rock-color-1k.ktx2",
+      "outputHash": "33d17ce0f3fc65518b52cd6cee3e6051d477da38b71bbee58d9cde56ee4348cc",
+      "bytes": 280987,
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/leafy-grass-color-1k.webp",
+      "sourceHash": "1bd6ffdcc0fa16973e36b36087956a27b09d447b0434a227c876c486c9f0509d",
+      "sourceBytes": 663448,
+      "file": "leafy-grass-color-1k.ktx2",
+      "outputHash": "24ce711562099206f1e17060fba6ac7724a4fbff16823f3f47d69b55515f61c2",
+      "bytes": 295948,
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/forest-ground-color-1k.webp",
+      "sourceHash": "26299869228c06dc1a3e2a3e348038489ed3cc130b5127f5cd00f0f7febba3b4",
+      "sourceBytes": 636908,
+      "file": "forest-ground-color-1k.ktx2",
+      "outputHash": "1956a4570ca9efbfaf64b56baf00e85f8c2de918c9dfea415cd6c6ee02cbe626",
+      "bytes": 289143,
+      "width": 1024,
+      "height": 1024,
+      "mipLevels": 11,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/wet-pebbled-riverbank-color-1k.webp",
+      "sourceHash": "7e8959d56b955f599bc8281b013e951e632897694c8650118259194c4eeab773",
+      "sourceBytes": 679338,
+      "file": "wet-pebbled-riverbank-color-1k.ktx2",
+      "outputHash": "a2d8323bb84aef3f2c0c0f333f0f170f6158936be6ff9655ffdd03fd1b779867",
+      "bytes": 405359,
+      "width": 1252,
+      "height": 1252,
+      "mipLevels": 11,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/pbr2k/pine_bark-2k-color.webp",
+      "sourceHash": "554076d9d290932f9acff64879d37ed8518c2baf3720f079faa87af1692fffce",
+      "sourceBytes": 1141770,
+      "file": "pine_bark-2k-color.ktx2",
+      "outputHash": "93fa26fdeede89ec86d3addc2412e4572074f01ad3eec0b4df2230cc240b502e",
+      "bytes": 897826,
+      "width": 2048,
+      "height": 2048,
+      "mipLevels": 12,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/pbr2k/forest_ground_04-2k-color.webp",
+      "sourceHash": "0d57d5d1593cd4b6c1620843461d4e23cee0119d40341a854d08fff8d13e3f51",
+      "sourceBytes": 2080246,
+      "file": "forest_ground_04-2k-color.ktx2",
+      "outputHash": "6ea3606810373c23675e1728ce5148af687c7977db019bed3a1a9f7fff859d99",
+      "bytes": 961974,
+      "width": 2048,
+      "height": 2048,
+      "mipLevels": 12,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/pbr2k/leafy_grass-2k-color.webp",
+      "sourceHash": "a33e4d1bd4303ad7e31fdf44f8f51503effad2bb8a48d39ec238b27912943fa6",
+      "sourceBytes": 2077018,
+      "file": "leafy_grass-2k-color.ktx2",
+      "outputHash": "126784e966ef6eef09b6bb625c212f641572b997da44cea5776a0016d885864d",
+      "bytes": 1074370,
+      "width": 2048,
+      "height": 2048,
+      "mipLevels": 12,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    },
+    {
+      "source": "textures/pbr2k/cliff_side-2k-color.webp",
+      "sourceHash": "d7706e2decb497302cdc695df71a84254f30f9306bb509d97e0fb3eccab2b361",
+      "sourceBytes": 1340494,
+      "file": "cliff_side-2k-color.ktx2",
+      "outputHash": "d3a60c814619b76dd3d3fd88563ca6247cd201dc025bb7705bc3d490d632a8d4",
+      "bytes": 934511,
+      "width": 2048,
+      "height": 2048,
+      "mipLevels": 12,
+      "options": {
+        "isUASTC": false,
+        "qualityLevel": 255,
+        "compressionLevel": 2,
+        "isPerceptual": true,
+        "isSetKTX2SRGBTransferFunc": true,
+        "generateMipmap": true,
+        "isYFlip": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f1e5"><title>Doodle Battle</title>
+<style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:repeating-linear-gradient(#f5f1e5 0 31px,#c7d1cd 32px);color:#315588;font:20px Georgia,serif}main{max-width:28rem;padding:2rem;text-align:center}img{border-radius:25%;width:96px}button{padding:1rem 2rem;border:2px solid #315588;border-radius:8px;background:#bed1ad;color:#233f36;font:inherit}</style>
+<main><img src="/icons/icon-192-v2.png" alt=""><h1>Doodle Battle</h1><p id="note">The game server is temporarily unavailable. Check your connection and try again.</p><button onclick="location.reload()">Try again</button></main>
+<script>
+const l=(navigator.languages?.[0]||navigator.language||'en').toLowerCase();
+if(l.startsWith('zh')){const t=/hant|tw|hk|mo/.test(l);document.documentElement.lang=t?'zh-TW':'zh-CN';document.title=document.querySelector('h1').textContent=t?'塗鴉戰鬥':'涂鸦战斗';document.querySelector('#note').textContent=t?'遊戲伺服器暫時無法連線。請檢查網路連線後重試。':'游戏服务器暂时无法连接。请检查网络连接后重试。';document.querySelector('button').textContent=t?'重新連線':'重新连接';}
+let checking=false;
+async function checkServer(){
+ if(checking||document.visibilityState!=='visible')return;
+ checking=true;
+ const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),5000);
+ try{const response=await fetch('/api/health',{cache:'no-store',credentials:'same-origin',signal:controller.signal});if(response.ok)location.reload();}
+ catch{/* Keep the offline shell visible while the server or TLS endpoint is unavailable. */}
+ finally{clearTimeout(timeout);checking=false;}
+}
+window.addEventListener('online',checkServer);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkServer();});
+setInterval(checkServer,15000);
+checkServer();
+</script></html>

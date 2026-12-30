@@ -1,0 +1,219 @@
+{
+  "version": "polyhaven-cc0-pbr2k-orm-v1",
+  "encoder": "sharp (pinned via vinext), WebP effort 5",
+  "note": "Derived from CC0 1.0 Poly Haven 2K JPG maps; ORM packs AO/Roughness/Height; no resampling.",
+  "assets": [
+    {
+      "id": "pine_bark",
+      "author": "Dimitrios Savva",
+      "usage": "all woodland trunks and branches",
+      "license": "CC0 1.0 (https://polyhaven.com/license)",
+      "acquired": "2026-12-29",
+      "sourceUrl": "https://polyhaven.com/a/pine_bark",
+      "sources": {
+        "diff": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+          "sha256": "741f333ab9f8a0996d8a53905b5ac792fab77d7ccb8cac5fbaed8c99b9f6abd5"
+        },
+        "nor_gl": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+          "sha256": "e91d024441a698523472ef2001be2eade2f73005d798466c7acd3ec5d585667f"
+        },
+        "arm": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_arm_2k.jpg",
+          "sha256": "34b678403ce3d069d590c407b2bef54ab5b0da1a55a8a7b64f420861b3986e2b"
+        },
+        "disp": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_disp_2k.jpg",
+          "sha256": "066b021e6192eb49019bde474bf55323d7f0f13706f32c308d96ac1dbcba7c3c"
+        }
+      },
+      "ormChannels": {
+        "R": "AO",
+        "G": "Roughness",
+        "B": "Height"
+      },
+      "outputs": {
+        "color": {
+          "file": "pine_bark-2k-color.webp",
+          "bytes": 1141770,
+          "sha256": "554076d9d290932f9acff64879d37ed8518c2baf3720f079faa87af1692fffce"
+        },
+        "normal": {
+          "file": "pine_bark-2k-normal.webp",
+          "bytes": 2067230,
+          "sha256": "f899ee8b5d3007d340ec8fb8408e142dfe41c61424889f52787ea1573ad975d9"
+        },
+        "orm": {
+          "file": "pine_bark-2k-orm.webp",
+          "bytes": 864694,
+          "sha256": "3cc18b92a8e9d002b711437b0fcf3014c45c0fa8d6a590a1731f08f5f1f0e84c"
+        },
+        "height": {
+          "file": "pine_bark-2k-height.png",
+          "bytes": 1966580,
+          "sha256": "b57439fa7ba7f53a38d83dd6005e59ac050b31fcf4ac8e2a55fb340d6351fd26"
+        }
+      }
+    },
+    {
+      "id": "forest_ground_04",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "usage": "forest floor",
+      "license": "CC0 1.0 (https://polyhaven.com/license)",
+      "acquired": "2026-12-29",
+      "sourceUrl": "https://polyhaven.com/a/forest_ground_04",
+      "sources": {
+        "diff": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg",
+          "sha256": "24b8aaf4c8547305d80b0e029ec365219ab1b90748d4ca5651bdc9e75bfde5e6"
+        },
+        "nor_gl": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_nor_gl_2k.jpg",
+          "sha256": "b37ac799ed410976541e0011c246fca254e74eaa3f096ae7a7d74178db5a6d9b"
+        },
+        "arm": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_arm_2k.jpg",
+          "sha256": "a6086cb5611fabcc3dd4c9ac74bcf6cf8ed5d07e136ebe51255a5a3bea9e42c6"
+        },
+        "disp": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_disp_2k.jpg",
+          "sha256": "2ab943aedc87e4f258db43365c65d9cb834923c85817bc8fc8262397014a35a5"
+        }
+      },
+      "ormChannels": {
+        "R": "AO",
+        "G": "Roughness",
+        "B": "Height"
+      },
+      "outputs": {
+        "color": {
+          "file": "forest_ground_04-2k-color.webp",
+          "bytes": 2080246,
+          "sha256": "0d57d5d1593cd4b6c1620843461d4e23cee0119d40341a854d08fff8d13e3f51"
+        },
+        "normal": {
+          "file": "forest_ground_04-2k-normal.webp",
+          "bytes": 2439568,
+          "sha256": "47fd9b397610a664cde3120fc4cc438da5aff1208714fc35f011b69a5cf66f1b"
+        },
+        "orm": {
+          "file": "forest_ground_04-2k-orm.webp",
+          "bytes": 1119696,
+          "sha256": "e4d6f1dae7de4bfba7b0e92fe07265d5cf42cb159ccca43701437b861e50b884"
+        },
+        "height": {
+          "file": "forest_ground_04-2k-height.png",
+          "bytes": 1073898,
+          "sha256": "bc0515abeb409b44dcbced621ccb38afd85368d3166a3a6cdf77dc05eb3b7cf9"
+        }
+      }
+    },
+    {
+      "id": "leafy_grass",
+      "author": "Charlotte Baglioni",
+      "usage": "grass and riverbank turf",
+      "license": "CC0 1.0 (https://polyhaven.com/license)",
+      "acquired": "2026-12-29",
+      "sourceUrl": "https://polyhaven.com/a/leafy_grass",
+      "sources": {
+        "diff": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+          "sha256": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113"
+        },
+        "nor_gl": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg",
+          "sha256": "df0cf0ce96e653f033e5b934d5b12995464bda027aa53bd12e329be889aa9f45"
+        },
+        "arm": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_arm_2k.jpg",
+          "sha256": "70d61c669fe9d186a84f5bb50e8a337083014d7e46534306a89d47d48fd5eb0e"
+        },
+        "disp": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg",
+          "sha256": "de34be0f135a3c92fe6e55cca9501a4cc40e02e84de9cc4c7fefded1da5bd3f3"
+        }
+      },
+      "ormChannels": {
+        "R": "AO",
+        "G": "Roughness",
+        "B": "Height"
+      },
+      "outputs": {
+        "color": {
+          "file": "leafy_grass-2k-color.webp",
+          "bytes": 2077018,
+          "sha256": "a33e4d1bd4303ad7e31fdf44f8f51503effad2bb8a48d39ec238b27912943fa6"
+        },
+        "normal": {
+          "file": "leafy_grass-2k-normal.webp",
+          "bytes": 2925304,
+          "sha256": "109452228f2690f84f99176986abfed3901f4a38279c89e4da1265f1f8f00e0c"
+        },
+        "orm": {
+          "file": "leafy_grass-2k-orm.webp",
+          "bytes": 1571096,
+          "sha256": "8392424b63ef185dc15ed41ba54f21b2cb52e20302f1def2360f6ac702738cd0"
+        },
+        "height": {
+          "file": "leafy_grass-2k-height.png",
+          "bytes": 3014746,
+          "sha256": "3ccb73c7672109e75baa0369063292beaeda8c94ec8c47fc22aec37f5bac6412"
+        }
+      }
+    },
+    {
+      "id": "cliff_side",
+      "author": "James Ray Cock, Jenelle van Heerden, Dario Barresi",
+      "usage": "cliff faces and river rock",
+      "license": "CC0 1.0 (https://polyhaven.com/license)",
+      "acquired": "2026-12-29",
+      "sourceUrl": "https://polyhaven.com/a/cliff_side",
+      "sources": {
+        "diff": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_diff_2k.jpg",
+          "sha256": "bc6f92d72eb6383ecc3a1094ed9f5b37efb36ccf83cf29699bb5990e6775afee"
+        },
+        "nor_gl": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_nor_gl_2k.jpg",
+          "sha256": "eec5c0bb3daa1ad72f0f9c1d19caf78e84dfedcf3283b35b5a5dcf163718025f"
+        },
+        "arm": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_arm_2k.jpg",
+          "sha256": "4c7eda3983f14892717baea852690840e6b4f6e7f30fb95f4f2c7c25b1856230"
+        },
+        "disp": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_disp_2k.jpg",
+          "sha256": "33ee73491688bccbdf6c23098c6357c1fa866007859e31a708aa50e1b70e1b7a"
+        }
+      },
+      "ormChannels": {
+        "R": "AO",
+        "G": "Roughness",
+        "B": "Height"
+      },
+      "outputs": {
+        "color": {
+          "file": "cliff_side-2k-color.webp",
+          "bytes": 1340494,
+          "sha256": "d7706e2decb497302cdc695df71a84254f30f9306bb509d97e0fb3eccab2b361"
+        },
+        "normal": {
+          "file": "cliff_side-2k-normal.webp",
+          "bytes": 1406886,
+          "sha256": "ac344fd2b44fdd268c96fc86fabe54212236dfa9bcabf323cebb74d0d8e6ff96"
+        },
+        "orm": {
+          "file": "cliff_side-2k-orm.webp",
+          "bytes": 366674,
+          "sha256": "4b36091b5cbac8b979cbd4f0f372ca11048e700ffe1956fce7106d43d6bd68b8"
+        },
+        "height": {
+          "file": "cliff_side-2k-height.png",
+          "bytes": 909615,
+          "sha256": "ae772088991e7d0d108c45a677980a2740fa41265325eda8389bffa200b5b9af"
+        }
+      }
+    }
+  ]
+}
